@@ -13,6 +13,10 @@ A machine learning project that classifies network traffic as benign or attack (
 7. Plots the confusion matrix and the top 10 most important features
 8. Saves the trained model to `models/random_forest_model.pkl`
 
+## Results
+
+The Random Forest reached about **99.98% accuracy** on the test set.
+
 ## Tech
 
 Python, pandas, NumPy, scikit-learn, Matplotlib, seaborn, joblib
