@@ -37,3 +37,7 @@ python main.py
 ```
 
 The trained model is written to `models/` (not committed, since it's regenerated each run).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
