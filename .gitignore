@@ -1,0 +1,8 @@
+dataset/
+models/
+*.csv
+*.pkl
+__pycache__/
+venv/
+.venv/
+.env
